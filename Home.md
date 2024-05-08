@@ -1,7 +1,7 @@
 NOTE
 #CMD: 
 - run project: npm run dev
-- tải dependence: npm i 
+- tải dependence: npm i + tên thư viện, lúc mới clone về thì npm i cho nó tải mấy thư viện trong file package
 - tắt web: ctrl + C 
 
 #Phím tắt:
